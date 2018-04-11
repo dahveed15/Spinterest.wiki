@@ -5,10 +5,10 @@
 * `/signup`
 * `/dashboard` - photo dashboard, homepage
 * `/users/:userId` - user profile
-* `/pins` - show all pins
-* `/pins/new` - upload/create a new pin
-* `/pins/:pinId` - show a pin
-* `/pins/:pinId/edit` - update a pin
+* `/spins` - show all spins
+* `/spins/new` - upload/create a new spin
+* `/spins/:spinId` - show a spin
+* `/spins/:spinId/edit` - update a spin
 * `/boards` - show all boards
 * `/boards/new` - create a new board
 * `/boards/:boardId` - show a board
