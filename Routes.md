@@ -18,7 +18,10 @@
 ## API Endpoints
 ### users
 `GET /api/users`
+
 `POST /api/session` - log a user in
+
 `DELETE /api/session` - log a user out
+
 `POST /api/users` - sign up
 
